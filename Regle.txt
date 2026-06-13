@@ -1,0 +1,14 @@
+Regle pour le base de donne
+	Creation d'un tableau:
+		-Requete:anamboary fafana name_of_table (type nom_colonne,type nom_colonne) //sensible au espace
+		-regle des type: doivent etre String ,Double ,Date seulement (Case sensitive)
+
+	-Insertion dans un tableau:
+		-Requete:ampidiro ao@ name_of_table (donne0,donne1)
+		-regle des donnes:
+			-String: doivent etre entre simple cotes exmple: 'Manda','Manda luc'
+			-double:chiffre pas de simple cote/double cote ....exmple:40.00
+			-Date :de la forme yyyy-mm-dd pas de double/simple cote exemple 2001-01-01
+
+	-selection dans un tableau:
+		-Requete:alaivo fafana name_of_table		
